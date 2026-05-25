@@ -1,0 +1,14 @@
+The following API tokens haven't been used recently and will be deactivated on May 30, 2026:
+
+-  SPY-3286 demo token
+
+Any integrations using these tokens will stop working. Use them before the deactivation date to keep them active.
+
+Zendesk is removing API tokens. To prepare, start moving your integrations to OAuth. Learn about transitioning to OAuth.
+
+Go to API tokens: https://dev.dev-orion-osborn.usw2-1.scooter.zendesk-dev.com/admin/apps-integrations/apis/zendesk-api/settings/tokens
+
+--------------------------------
+This email is a service from Dev.
+
+
